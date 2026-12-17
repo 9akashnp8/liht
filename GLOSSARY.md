@@ -24,6 +24,10 @@ _Avoid_: Template, plan, program
 One session that was actually performed, with a start and an end, containing the **Sets** done. It may be started from a **Routine**, in which case it begins as a copy of that plan.
 _Avoid_: Session, training, log
 
+**Active Workout**:
+The one **Workout** that has started and not yet finished. At most one exists at a time.
+_Avoid_: Current workout, live session, ongoing workout
+
 **Set**:
 One logged effort of an **Exercise** within a **Workout**. Its fields depend on the **Exercise Kind**, and it has one **Set Type**.
 _Avoid_: Rep, entry
